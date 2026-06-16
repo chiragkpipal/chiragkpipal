@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 💫 About Me
 💻 Full Stack Developer focused on building scalable web applications and modern digital experiences.<br><br>🔭 Currently building full-stack products with React, Next.js, Node.js, and PostgreSQL.<br><br>🌱 Exploring system design, cloud technologies, and performance optimization.<br><br>📫 Reach me at: chiragpipal@outlook.com
 
 
